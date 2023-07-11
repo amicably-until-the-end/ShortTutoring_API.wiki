@@ -20,7 +20,8 @@
 
 ## Response Rules
 
-`201` Success    
+`200` Success    
+`201` Created    
 `400` BadRequest    
 `401` Unauthorized    
 `403` Forbidden    
