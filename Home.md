@@ -17,3 +17,11 @@
 
 🛰️ test
 > 테스트 및 테스트 코드 (Write Test code.)
+
+## Response Rules
+
+201 - Success
+400 - BadRequest
+401 - Unauthorized
+403 - Forbidden
+404 - NotFound
