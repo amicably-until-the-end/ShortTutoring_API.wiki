@@ -22,6 +22,7 @@
 
 `200` Success    
 `201` Created    
+`304` NotModified   
 `400` BadRequest    
 `401` Unauthorized    
 `403` Forbidden    
